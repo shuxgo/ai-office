@@ -1,0 +1,23 @@
+# Local state and user configuration
+AI-Office-State/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.db-*
+.env
+.env.*
+*.pem
+*.key
+
+# Generated and editor files
+node_modules/
+coverage/
+*.log
+*.tmp
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
